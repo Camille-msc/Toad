@@ -1,0 +1,13 @@
+# build maven
+toad-backend/target/
+
+# ide
+toad-backend/.vscode/
+toad-backend/.idea/
+*.iml
+
+# contient le mot de passe de la bdd et le secret jwt - copier .example et renseigner les valeurs
+toad-backend/src/main/resources/application.properties
+
+# fichiers macos
+.DS_Store

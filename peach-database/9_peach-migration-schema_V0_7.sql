@@ -1,0 +1,10 @@
+DELIMITER //
+
+CREATE PROCEDURE reinitialisation_reversion()
+BEGIN
+    SET FOREIGN_KEY_CHECKS = 0;
+    TRUNCATE TABLE rental;
+    SET FOREIGN_KEY_CHECKS = 1;
+END//
+
+DELIMITER ;

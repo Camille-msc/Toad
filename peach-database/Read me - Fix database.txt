@@ -1,0 +1,13 @@
+# Toad Backend - Correction Script SQL
+
+---
+Nous avons modifié deux éléments lié a la base de données
+
+Ordre d'execution : "5_peach-migration-schema_V0.3" puis application.properties
+
+(les deux fichiers ont été push sur git)
+
+
+README rédigé par : Victor et Isabelle
+Date : 2025-11-06
+
